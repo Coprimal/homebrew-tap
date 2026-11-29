@@ -24,6 +24,7 @@ trusts that cask ([tap trust](https://docs.brew.sh/Tap-Trust)). To trust the who
 | App | Install | Description | Requirements |
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Coprimal/Histq/main/assets/logo_512.png" width="20" alt="" /> [Histq](https://histq.coprimal.dev) | `brew install --cask coprimal/tap/histq` | A native macOS git client that drives the git you already have. | macOS 15+, Apple silicon, git 2.36+ |
+| <img src="https://raw.githubusercontent.com/Coprimal/CmdTab/main/assets/logo.png" width="20" alt="" /> [CmdTab](https://github.com/Coprimal/CmdTab) | `brew install --cask coprimal/tap/cmdtab` | Cmd+Tab between windows, not apps. | macOS 15+, Apple silicon |
 
 ## Updates
 
