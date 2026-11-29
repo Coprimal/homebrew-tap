@@ -33,7 +33,10 @@ trusts that cask ([tap trust](https://docs.brew.sh/Tap-Trust)). To trust the who
 | <img src="https://raw.githubusercontent.com/Coprimal/OpenDisplay/main/assets/logo.png" width="20" alt="" /> [OpenDisplay](https://github.com/Coprimal/OpenDisplay) | `brew install --cask coprimal/tap/coprimal-opendisplay` | Unlock Flexible HiDPI scaling and manage your screens. | macOS 26+, Apple silicon |
 | <img src="https://raw.githubusercontent.com/Coprimal/PopGuy/main/assets/logo_nobg.png" width="20" alt="" /> [PopGuy](https://popguy.coprimal.dev) | `brew install --cask coprimal/tap/popguy` | Select text in any app, get a floating toolbar to improve, translate or transform it with AI. | macOS 13+ |
 | <img src="https://raw.githubusercontent.com/Coprimal/SegDown/main/assets/logo_512.png" width="20" alt="" /> [SegDown](https://github.com/Coprimal/SegDown) | `brew install --cask coprimal/tap/segdown` | A video download manager for your browser: save the whole video, or only the time ranges you mark. | macOS 15+, installs yt-dlp, ffmpeg and deno |
-| <img src="https://raw.githubusercontent.com/Coprimal/SimpleMapper/main/assets/logo.png" width="20" alt="" /> [SimpleMapper](https://github.com/Coprimal/SimpleMapper) | `brew install --cask coprimal/tap/simplemapper` | A lightweight key remapper, a simple alternative to Karabiner-Elements. | macOS 14+ |
+| <img src="https://raw.githubusercontent.com/Coprimal/SimpleMapper/main/assets/logo.png" width="20" alt="" /> [SimpleMapper](https://github.com/Coprimal/SimpleMapper) | `brew install --cask coprimal/tap/simplemapper` | A lightweight key remapper for macOS. | macOS 14+ |
+
+OpenDisplay's token is `coprimal-opendisplay` because the official Homebrew casks already have an
+unrelated `opendisplay` (another app, also named `OpenDisplay.app`); the two conflict, so install one.
 
 ## Updates
 
