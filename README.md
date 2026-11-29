@@ -1,0 +1,43 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Coprimal/brand/main/assets/logo_tight.png" width="80" alt="Coprimal logo" />
+  <h1>Coprimal Homebrew Tap</h1>
+  <p>Install <a href="https://coprimal.dev">Coprimal</a> apps on macOS with <a href="https://brew.sh">Homebrew</a>.<br />By devs. For devs. Still devs.</p>
+  <p>
+    <a href="https://coprimal.dev">Website</a> ·
+    <a href="https://github.com/Coprimal">GitHub</a> ·
+    <a href="https://github.com/Coprimal/brand">Brand assets</a>
+  </p>
+</div>
+
+## Install
+
+```sh
+brew install --cask coprimal/tap/<app>
+```
+
+Homebrew adds the tap the first time. To add it on its own: `brew tap coprimal/tap`.
+
+## Apps
+
+| App | Install | Description | Requirements |
+| --- | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/Coprimal/Histq/main/assets/logo_512.png" width="20" alt="" /> [Histq](https://histq.coprimal.dev) | `brew install --cask coprimal/tap/histq` | A native macOS git client that drives the git you already have. | macOS 15+, Apple silicon, git 2.36+ |
+
+## Updates
+
+The apps update themselves (Sparkle), so their casks are marked `auto_updates`. A plain
+`brew upgrade` leaves them alone; `brew upgrade --greedy` updates them through Homebrew too.
+
+## Uninstall
+
+```sh
+brew uninstall --cask <app>          # removes the app
+brew uninstall --cask --zap <app>    # also removes its settings and caches
+```
+
+## How the casks are made
+
+Each cask is generated and committed by its app's release script (for Histq,
+[`scripts/publish-cask.sh`](https://github.com/Coprimal/Histq/blob/main/scripts/publish-cask.sh)),
+with the version and sha256 of the notarized zip on the app's GitHub Release. Don't edit
+`Casks/` by hand: the next release overwrites it. Report problems in the app's own repository.
