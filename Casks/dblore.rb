@@ -20,8 +20,8 @@ cask "dblore" do
   binary "#{appdir}/Dblore.app/Contents/Helpers/dblore"
 
   zap trash: [
-    "~/Library/Application Support/Dblore",
     "~/Library/Application Support/Dblore CLI",
+    "~/Library/Application Support/Dblore",
     "~/Library/Caches/ace.thi.Dblore",
     "~/Library/Containers/ace.thi.Dblore",
     "~/Library/HTTPStorages/ace.thi.Dblore",
