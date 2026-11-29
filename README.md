@@ -15,7 +15,9 @@
 brew install --cask coprimal/tap/<app>
 ```
 
-Homebrew adds the tap the first time. To add it on its own: `brew tap coprimal/tap`.
+Homebrew adds the tap the first time, and installing by the full name (`coprimal/tap/<app>`)
+trusts that cask ([tap trust](https://docs.brew.sh/Tap-Trust)). To trust the whole tap instead:
+`brew trust coprimal/tap`.
 
 ## Apps
 
