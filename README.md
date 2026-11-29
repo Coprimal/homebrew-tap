@@ -26,6 +26,7 @@ trusts that cask ([tap trust](https://docs.brew.sh/Tap-Trust)). To trust the who
 | <img src="https://raw.githubusercontent.com/Coprimal/Histq/main/assets/logo_512.png" width="20" alt="" /> [Histq](https://histq.coprimal.dev) | `brew install --cask coprimal/tap/histq` | A native macOS git client that drives the git you already have. | macOS 15+, Apple silicon, git 2.36+ |
 | <img src="https://raw.githubusercontent.com/Coprimal/CmdTab/main/assets/logo.png" width="20" alt="" /> [CmdTab](https://github.com/Coprimal/CmdTab) | `brew install --cask coprimal/tap/cmdtab` | Cmd+Tab between windows, not apps. | macOS 15+, Apple silicon |
 | <img src="https://raw.githubusercontent.com/Coprimal/OpenDisplay/main/assets/logo.png" width="20" alt="" /> [OpenDisplay](https://github.com/Coprimal/OpenDisplay) | `brew install --cask coprimal/tap/coprimal-opendisplay` | Unlock Flexible HiDPI scaling and manage your screens. | macOS 26+, Apple silicon |
+| <img src="https://raw.githubusercontent.com/Coprimal/SimpleMapper/main/assets/logo.png" width="20" alt="" /> [SimpleMapper](https://github.com/Coprimal/SimpleMapper) | `brew install --cask coprimal/tap/simplemapper` | A lightweight key remapper, a simple alternative to Karabiner-Elements. | macOS 14+ |
 
 ## Updates
 
