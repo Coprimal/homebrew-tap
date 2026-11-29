@@ -2,8 +2,7 @@ cask "histq" do
   version "0.7.0"
   sha256 "2a355956fc6dc573bcb5448c175a19a71277a2fec59b3bebec653df894141204"
 
-  url "https://github.com/Coprimal/Histq/releases/download/v#{version}/Histq-#{version}.zip",
-      verified: "github.com/Coprimal/Histq/"
+  url "https://github.com/Coprimal/Histq/releases/download/v#{version}/Histq-#{version}.zip"
   name "Histq"
   desc "Native git client that drives the git you already have"
   homepage "https://histq.coprimal.dev/"
