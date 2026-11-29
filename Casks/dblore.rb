@@ -21,6 +21,7 @@ cask "dblore" do
 
   zap trash: [
     "~/Library/Application Support/Dblore",
+    "~/Library/Application Support/Dblore CLI",
     "~/Library/Caches/ace.thi.Dblore",
     "~/Library/Containers/ace.thi.Dblore",
     "~/Library/HTTPStorages/ace.thi.Dblore",
