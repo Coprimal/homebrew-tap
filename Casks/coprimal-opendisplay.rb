@@ -12,8 +12,8 @@ cask "coprimal-opendisplay" do
     strategy :sparkle, &:short_version
   end
 
-  conflicts_with cask: "opendisplay"
   auto_updates true
+  conflicts_with cask: "opendisplay"
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
