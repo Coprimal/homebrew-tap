@@ -1,6 +1,6 @@
 cask "cmdtab" do
-  version "0.1.3"
-  sha256 "b4e853392d0c153a8f6ec2fffd8e6ae242abd74f0e92780b89a3b0c49447744e"
+  version "0.1.4"
+  sha256 "cef14c2d2bc6c0824a56ef7df52314da3eee2f540ba9bac0e5fab33ae3982c58"
 
   url "https://github.com/Coprimal/CmdTab/releases/download/v#{version}/CmdTab-#{version}.dmg"
   name "CmdTab"
