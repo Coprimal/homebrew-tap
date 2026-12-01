@@ -1,6 +1,6 @@
 cask "echodiar" do
-  version "1.8.0"
-  sha256 "1b66f5ed2114f1024ff2d04ccbe4ad19c65031a4f88993c907f35905dc29ae25"
+  version "1.8.1"
+  sha256 "6da4c853f6e4c8c258667576928d5241b439fbc7ed61aedd6df2a75310b81696"
 
   url "https://github.com/Coprimal/EchoDiar/releases/download/v#{version}/EchoDiar-#{version}.dmg"
   name "EchoDiar"
@@ -13,7 +13,6 @@ cask "echodiar" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "EchoDiar.app"
