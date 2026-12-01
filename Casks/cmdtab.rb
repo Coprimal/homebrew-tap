@@ -1,6 +1,6 @@
 cask "cmdtab" do
-  version "0.1.4"
-  sha256 "cef14c2d2bc6c0824a56ef7df52314da3eee2f540ba9bac0e5fab33ae3982c58"
+  version "0.1.5"
+  sha256 "7247a693a4c2390d7b6c5fdf6c27f20a91f5d6304ce6557c60026208d78f0072"
 
   url "https://github.com/Coprimal/CmdTab/releases/download/v#{version}/CmdTab-#{version}.dmg"
   name "CmdTab"
@@ -13,7 +13,6 @@ cask "cmdtab" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "CmdTab.app"
