@@ -1,6 +1,6 @@
 cask "dotlore" do
-  version "0.9.10"
-  sha256 "50dec8a8998640bf4c66a6923184f317b76eb82bd987870f0be3f7994a8e0821"
+  version "0.10.0"
+  sha256 "6c7aa2ccfa5539499a44902ebeaae1f74e73fa7af63b751422fd2ba63ed1dea8"
 
   url "https://github.com/Coprimal/dotlore/releases/download/v#{version}/Dotlore_#{version}_universal.dmg"
   name "Dotlore"
