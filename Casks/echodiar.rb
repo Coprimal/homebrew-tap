@@ -1,6 +1,6 @@
 cask "echodiar" do
-  version "1.8.3"
-  sha256 "853934bc28a0a3710a6fea076d359c66a8be2c8dc6314e9aaa7cc81168a2f653"
+  version "1.8.4"
+  sha256 "47f46dd9b92bcffdac7c40db493ac87a520c320938826cdd5c586fb7a824dbf4"
 
   url "https://github.com/Coprimal/EchoDiar/releases/download/v#{version}/EchoDiar-#{version}.dmg"
   name "EchoDiar"
