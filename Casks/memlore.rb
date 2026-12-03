@@ -1,6 +1,6 @@
 cask "memlore" do
-  version "0.2.7"
-  sha256 "28a5454d2f6d2cbeae879ec01f0e26505a9a6544d3ba828b1c42c497e328d1ed"
+  version "0.3.0"
+  sha256 "732b2d5c1b12aff855249d7e5214b7fce5282b96d8b390cf4cdf6379c1d13a83"
 
   url "https://github.com/Coprimal/memlore/releases/download/v#{version}/Memlore_#{version}_universal.dmg"
   name "Memlore"
