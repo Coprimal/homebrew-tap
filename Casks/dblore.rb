@@ -1,6 +1,6 @@
 cask "dblore" do
-  version "0.10.3"
-  sha256 "908f2e2c4816d481935b97bf2e2f05f39c93301429ded564c3a3a2dcb42b636b"
+  version "0.10.4"
+  sha256 "54844c06b8dfce0756d2487aa48424cd95037a2c50fd5afa3b7437e1aab5d057"
 
   url "https://github.com/Coprimal/Dblore/releases/download/v#{version}/Dblore-#{version}.dmg"
   name "Dblore"
