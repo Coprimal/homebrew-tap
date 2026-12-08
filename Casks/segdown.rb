@@ -1,6 +1,6 @@
 cask "segdown" do
-  version "0.7.8"
-  sha256 "cb2d99c7e444f49583e4b3b95c62a0246f37d891392aa07c3848ef7531403605"
+  version "0.7.9"
+  sha256 "d490b588429e85f510c525863482a859df171b5bed3b693147b6ca5ecb350a6f"
 
   url "https://github.com/Coprimal/SegDown/releases/download/v#{version}/SegDown-#{version}.dmg"
   name "SegDown"
