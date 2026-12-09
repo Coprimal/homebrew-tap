@@ -1,6 +1,6 @@
 cask "popguy" do
-  version "1.4.17"
-  sha256 "fde4a9ec31e5db77f0f8d0886887e2ef7f71861c856cdadf233258821828e351"
+  version "1.5.0"
+  sha256 "bba67c47845a139a8fa4e5a62cd101ad11cb8327291797fba310f72cb91268f8"
 
   url "https://github.com/Coprimal/PopGuy/releases/download/v#{version}/PopGuy-#{version}.dmg"
   name "PopGuy"
