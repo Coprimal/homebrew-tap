@@ -1,6 +1,6 @@
 cask "histq" do
-  version "0.8.4"
-  sha256 "34c47ef62fc8bf26ac8b4489a39d1fd54c4965ddb06d431374097a9afeafc055"
+  version "0.8.5"
+  sha256 "498bbf795c872dffc00c39e6bd26704331dd6cc9fa72e9fcdf0337ac31063705"
 
   url "https://github.com/Coprimal/Histq/releases/download/v#{version}/Histq-#{version}.zip"
   name "Histq"
