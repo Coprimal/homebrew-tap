@@ -1,6 +1,6 @@
 cask "flypad" do
-  version "0.3.0"
-  sha256 "da9d4d3c9b7bd86df52b42dcd73150754d3d540665d526c110202bb2c21b8fb0"
+  version "0.3.1"
+  sha256 "1c909121a5cddc6ab2604b26ffcb229242cb43930538559c3ac8b8031f35848f"
 
   url "https://github.com/Coprimal/FlyPad/releases/download/v#{version}/FlyPad-#{version}.dmg"
   name "FlyPad"
