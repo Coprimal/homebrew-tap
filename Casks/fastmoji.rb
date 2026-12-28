@@ -1,6 +1,6 @@
 cask "fastmoji" do
-  version "1.0.2"
-  sha256 "54e2fdea7a9954acff6d5283a7b85f584271e649ce813587230168147d926066"
+  version "1.0.3"
+  sha256 "47fe85a389f2ae5786064051321f7633f01c82d4f0f2e3fde2d36e15a0c0fa20"
 
   url "https://github.com/Coprimal/FastMoji/releases/download/v#{version}/FastMoji-#{version}.dmg"
   name "FastMoji"
